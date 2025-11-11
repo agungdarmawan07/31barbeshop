@@ -1,0 +1,152 @@
+#main {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-color: #f1f1f1;
+}
+
+.logo {
+  margin-top: 5rem;
+}
+
+.logo-wut {
+  height: 218px;
+}
+
+.logo-sd {
+  height: 200px;
+}
+
+.headtag {
+  font-weight: 700;
+  font-size: 25px;
+  line-height: 30px;
+  color: #ffc300;
+}
+
+.subtag {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  color: #1d1d1b;
+}
+.visitag {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 22px;
+  text-align: center;
+  color: #837d7d;
+}
+
+.btn-login {
+  border-radius: 15px;
+  background-color: #1bc5bd;
+  width: 440px;
+  height: 45px;
+  border: none;
+}
+
+.btn-login:hover {
+  background-color: #4bc4c2;
+}
+
+.logo-masuk {
+  width: 20px;
+  fill: white;
+}
+
+input[type="text"] {
+  width: 400px;
+  height: 45px;
+  background: #f2f2f2;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+input[type="password"] {
+  width: 400px;
+  height: 45px;
+  background: #f2f2f2;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+input[type="radio"] {
+  display: inline-block;
+  vertical-align: middle;
+  width: 25px;
+  height: 25px;
+  color: red;
+}
+
+label {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.evaluasi {
+  margin-top: 0.6rem;
+  color: #ffc300;
+  font-weight: 500;
+  margin-bottom: 4rem;
+}
+
+@media only screen and (max-width: 998px) {
+  input[type="text"] {
+    width: 320px;
+    height: 45px;
+    background: #f2f2f2;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+  }
+  input[type="password"] {
+    width: 320px;
+    height: 45px;
+    background: #f2f2f2;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+  }
+
+  .btn-login {
+    border-radius: 15px;
+    background-color: #1bc5bd;
+    width: 330px;
+    height: 45px;
+    border: none;
+  }
+}
+
+@media only screen and (max-width: 568px) {
+  .logo-wut {
+    height: 100px;
+  }
+
+  .logo-sd {
+    height: 90px;
+  }
+  input[type="text"] {
+    width: 200px;
+    height: 45px;
+    background: #f2f2f2;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+  }
+  input[type="password"] {
+    width: 200px;
+    height: 45px;
+    background: #f2f2f2;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+  }
+  .btn-login {
+    border-radius: 15px;
+    background-color: #1bc5bd;
+    width: 245px;
+    height: 45px;
+    border: none;
+  }
+}
